@@ -1,10 +1,10 @@
 {
   "name": "Canta · Karaoke con amigos",
   "short_name": "Canta",
-  "start_url": "/canta/",
-  "scope": "/canta/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#150a20",
-  "theme_color": "#12091d"
+  "orientation": "any",
+  "background_color": "#100e19",
+  "theme_color": "#100e19"
 }
